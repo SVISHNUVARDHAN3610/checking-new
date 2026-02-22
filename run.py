@@ -12,3 +12,5 @@ if __name__ =="__main__":
   buffer = Buffer()
   main = Main(21,5,5,buffer,2,100,100)
   main.run()
+
+#this help to run from saving data into buffer
